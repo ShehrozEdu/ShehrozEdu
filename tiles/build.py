@@ -127,6 +127,31 @@ def name(t):
 save("name", 832, 232, "Shehroz Batt, full-stack developer, Jammu, India", name)
 
 
+# --- intro: a headline and the stack ----------------------------------------
+STACK = ["TypeScript", "React", "Node", "Express", "MongoDB"]
+
+
+def intro(t):
+    yield text("I build web apps end to end,", 0, 46, 38, t["text"], "bold")
+    yield text("from the API to the interface.", 0, 92, 38, t["soft"], "bold")
+    x = 0
+    for label in STACK:
+        yield circle(x + 5, 131, 5, t["blue"])
+        yield text(label, x + 20, 138, 21, t["text"], "mono")
+        x += 20 + len(label) * 12.6 + 34
+
+
+save("intro", 832, 156, "I build web apps end to end, from the API to the interface. " + ", ".join(STACK), intro)
+
+
+# --- link buttons: 8px of empty space on the right, so four fit in one row ---
+for file, label in [("try", "Try ejs2react"), ("npm", "npm"), ("linkedin", "LinkedIn"), ("email", "Email")]:
+    main = file == "try"
+    save(f"link-{file}", 210, 64, label, lambda t: [
+        tile(0, 0, 202, 64, BLUE if main else t["card"], text(label, 101, 40, 23, WHITE if main else t["text"], "bold", center=True))
+    ])
+
+
 # --- ejs2react: the only solid colour card ----------------------------------
 save("ejs2react", 832, 344, "ejs2react: moves Express and EJS apps to React and proves the pages still match", lambda t: [
     tile(

@@ -2,9 +2,11 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="tiles/name-dark.svg"><img src="tiles/name-light.svg" width="98.5%" alt="Shehroz Batt, full-stack developer in Jammu, India"></picture>
 </p>
 
-I build web apps with TypeScript, React, Node, Express and MongoDB. My personal project is **ejs2react**, a command-line tool that moves old Express + EJS apps to React.
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="tiles/intro-dark.svg"><img src="tiles/intro-light.svg" width="98.5%" alt="I build web apps end to end, from the API to the interface. TypeScript, React, Node, Express, MongoDB."></picture>
+</p>
 
-[Try ejs2react](https://ejs2react.vercel.app) · [npm](https://www.npmjs.com/package/ejs2react) · [LinkedIn](https://www.linkedin.com/in/shehrozbatt) · [Email](mailto:battshehroz@gmail.com)
+<p><a href="https://ejs2react.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="tiles/link-try-dark.svg"><img src="tiles/link-try-light.svg" width="24.86%" alt="Try ejs2react"></picture></a><a href="https://www.npmjs.com/package/ejs2react"><picture><source media="(prefers-color-scheme: dark)" srcset="tiles/link-npm-dark.svg"><img src="tiles/link-npm-light.svg" width="24.86%" alt="npm"></picture></a><a href="https://www.linkedin.com/in/shehrozbatt"><picture><source media="(prefers-color-scheme: dark)" srcset="tiles/link-linkedin-dark.svg"><img src="tiles/link-linkedin-light.svg" width="24.86%" alt="LinkedIn"></picture></a><a href="mailto:battshehroz@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="tiles/link-email-dark.svg"><img src="tiles/link-email-light.svg" width="24.86%" alt="Email"></picture></a></p>
 
 <p>
   <a href="https://github.com/ShehrozEdu/ejs2react"><picture><source media="(prefers-color-scheme: dark)" srcset="tiles/ejs2react-dark.svg"><img src="tiles/ejs2react-light.svg" width="98.5%" alt="ejs2react: moves Express and EJS apps to React and proves the pages still match"></picture></a>
